@@ -72,7 +72,7 @@
         } catch (e) { /* 年範囲にフォールバック */ }
         if (names.length === 0) {
             for (let y = 1998; y <= 2026; y++) names.push('CSS' + y);
-            for (let y = 2001; y <= 2026; y++) names.push('SCIS' + y);
+            for (let y = 2001; y <= 2027; y++) names.push('SCIS' + y);
         }
         const loaded = await Promise.all(names.map(async (name) => {
             const m = name.match(/^([A-Za-z]+)(\d{4})$/);

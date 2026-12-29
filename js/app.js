@@ -167,7 +167,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 { name: 'SCIS2023', path: 'data/scis2023.json' },
                 { name: 'SCIS2024', path: 'data/scis2024.json' },
                 { name: 'SCIS2025', path: 'data/scis2025.json' },
-                { name: 'SCIS2026', path: 'data/scis2026.json' }
+                { name: 'SCIS2026', path: 'data/scis2026.json' },
+                { name: 'SCIS2027', path: 'data/scis2027.json' }
             ];
 
             const loadPromises = dataFiles.map(async (file) => {
